@@ -1,0 +1,19 @@
+### Login
+# @name login
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+	"email": "testuser55@example.com",
+	"password": "Testpassword123!"
+}
+
+
+### Me
+POST http://localhost:3000/users/me
+Authorization: Bearer {{login.response.body.accessToken}}
+
+
+### Me
+POST http://localhost:3000/users/me
+Authorization: Bearer 1234124
